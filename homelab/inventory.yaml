@@ -3,6 +3,38 @@
 # status: todo | recon | backed-up | in-progress | done | parked | bricked
 schema_version: 1
 devices:
+  - id: hisense-tv
+    category: tv
+    brand: Hisense
+    model: ~ # unknown until home: read back-panel sticker
+    hw_revision: ~
+    fcc_id: ~
+    soc: ~
+    os_platform: ~ # Google TV / Fire TV / Roku TV / VIDAA: see playbooks/hisense-tv.md step 0
+    firmware_version: ~
+    auto_update: ~
+    network: ~
+    ip_or_mac: ~
+    tier_target: T1 # first target device
+    status: todo
+    note: devices/hisense-tv.md
+
+  - id: main-router
+    category: router
+    brand: TP-Link
+    model: ~ # "newest big Archer": confirm from bottom sticker (Archer BExxx, Ver x.x)
+    hw_revision: ~
+    fcc_id: ~
+    soc: ~
+    os_platform: TP-Link stock
+    firmware_version: ~
+    auto_update: ~
+    network: ethernet
+    ip_or_mac: ~
+    tier_target: T0 # OpenWrt not viable on Wi-Fi 7 Archers yet
+    status: todo
+    note: ~
+
   - id: example-living-room-tv # kebab-case, unique, matches devices/<id>.md
     category: tv # tv | streamer | router | ap | switch | smart-plug | bulb | camera | speaker | hub | thermostat | appliance | car | phone | other
     brand: ~
