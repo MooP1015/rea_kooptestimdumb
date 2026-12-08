@@ -1,0 +1,3 @@
+# Firmware dumps and extraction output stay local: large, often vendor-copyrighted.
+dumps/*
+!dumps/.gitkeep

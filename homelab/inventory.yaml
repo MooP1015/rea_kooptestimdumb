@@ -1,0 +1,20 @@
+# One entry per physical device. Leave a field blank (~) if unknown; don't guess.
+# tier_target: T0 network block | T1 soft debloat | T2 root | T3 custom firmware
+# status: todo | recon | backed-up | in-progress | done | parked | bricked
+schema_version: 1
+devices:
+  - id: example-living-room-tv # kebab-case, unique, matches devices/<id>.md
+    category: tv # tv | streamer | router | ap | switch | smart-plug | bulb | camera | speaker | hub | thermostat | appliance | car | phone | other
+    brand: ~
+    model: ~ # exact model number from the sticker, e.g. OLED65C3PUA
+    hw_revision: ~
+    fcc_id: ~
+    soc: ~ # e.g. MT5895, BK7231N, ESP32-C3, IPQ8074
+    os_platform: ~ # webOS | Tizen | Google TV | Android TV | Fire OS | Roku OS | vendor RTOS | ...
+    firmware_version: ~ # exact current version; check before any root attempt
+    auto_update: ~ # on | off | unknown. Turn OFF before rooting anything.
+    network: ~ # wifi | ethernet | zigbee | z-wave | thread | ble | none
+    ip_or_mac: ~
+    tier_target: ~
+    status: todo
+    note: devices/example-living-room-tv.md
